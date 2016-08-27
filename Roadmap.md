@@ -7,6 +7,7 @@
 
 - [Webpack Dev Server](https://webpack.github.io/docs/webpack-dev-server.html)  
 - SVGSprite Generator  
+- ImageMin  
 - Sass-Compiling mit PostCSS-Plugins  
 - Sass-Linting? 
 - ES6-Compilation  
