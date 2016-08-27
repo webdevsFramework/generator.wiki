@@ -22,7 +22,7 @@
 
 - settings.sass  
 - mixins.sass  
-- function.scss
+- functions.scss
 
 ## JavaScript
 
