@@ -5,4 +5,12 @@
 
 ## Gulp Tasks
 
-- [Webpack Dev Server](https://webpack.github.io/docs/webpack-dev-server.html)
+- [Webpack Dev Server](https://webpack.github.io/docs/webpack-dev-server.html)  
+- SVGSprite Generator  
+- Sass-Compiling mit PostCSS-Plugins  
+- Sass-Linting? 
+- ES6-Compilation  
+- ES6-Linting  
+- Template-Compilation  
+  - Twig
+  - Pug
