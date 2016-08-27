@@ -14,4 +14,13 @@
 - ES6-Linting  
 - Template-Compilation  
   - Twig
-  - Pug
+  - Pug  
+  
+# Boilerplate  
+
+## Sass
+
+- settings.sass  
+- mixins.sass  
+
+## JavaScript
